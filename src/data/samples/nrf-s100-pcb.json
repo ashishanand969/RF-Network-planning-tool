@@ -1,0 +1,230 @@
+{
+ "name": "NRF-S100 Sensor PCB antenna",
+ "company": "Nimbus RF Labs (sample data)",
+ "frequencyMHz": 866,
+ "units": "dBi",
+ "azimuth": [
+  {
+   "angle": 0,
+   "gain": -1.0
+  },
+  {
+   "angle": 10,
+   "gain": -1.03
+  },
+  {
+   "angle": 20,
+   "gain": -1.11
+  },
+  {
+   "angle": 30,
+   "gain": -1.24
+  },
+  {
+   "angle": 40,
+   "gain": -1.43
+  },
+  {
+   "angle": 50,
+   "gain": -1.67
+  },
+  {
+   "angle": 60,
+   "gain": -1.96
+  },
+  {
+   "angle": 70,
+   "gain": -2.31
+  },
+  {
+   "angle": 80,
+   "gain": -2.71
+  },
+  {
+   "angle": 90,
+   "gain": -3.16
+  },
+  {
+   "angle": 100,
+   "gain": -3.67
+  },
+  {
+   "angle": 110,
+   "gain": -4.23
+  },
+  {
+   "angle": 120,
+   "gain": -4.84
+  },
+  {
+   "angle": 130,
+   "gain": -5.51
+  },
+  {
+   "angle": 140,
+   "gain": -6.23
+  },
+  {
+   "angle": 150,
+   "gain": -7.0
+  },
+  {
+   "angle": 160,
+   "gain": -7.83
+  },
+  {
+   "angle": 170,
+   "gain": -8.71
+  },
+  {
+   "angle": 180,
+   "gain": -9.0
+  },
+  {
+   "angle": 190,
+   "gain": -8.71
+  },
+  {
+   "angle": 200,
+   "gain": -7.83
+  },
+  {
+   "angle": 210,
+   "gain": -7.0
+  },
+  {
+   "angle": 220,
+   "gain": -6.23
+  },
+  {
+   "angle": 230,
+   "gain": -5.51
+  },
+  {
+   "angle": 240,
+   "gain": -4.84
+  },
+  {
+   "angle": 250,
+   "gain": -4.23
+  },
+  {
+   "angle": 260,
+   "gain": -3.67
+  },
+  {
+   "angle": 270,
+   "gain": -3.16
+  },
+  {
+   "angle": 280,
+   "gain": -2.71
+  },
+  {
+   "angle": 290,
+   "gain": -2.31
+  },
+  {
+   "angle": 300,
+   "gain": -1.96
+  },
+  {
+   "angle": 310,
+   "gain": -1.67
+  },
+  {
+   "angle": 320,
+   "gain": -1.43
+  },
+  {
+   "angle": 330,
+   "gain": -1.24
+  },
+  {
+   "angle": 340,
+   "gain": -1.11
+  },
+  {
+   "angle": 350,
+   "gain": -1.03
+  }
+ ],
+ "elevation": [
+  {
+   "angle": -90,
+   "gain": -13.0
+  },
+  {
+   "angle": -80,
+   "gain": -13.0
+  },
+  {
+   "angle": -70,
+   "gain": -10.19
+  },
+  {
+   "angle": -60,
+   "gain": -7.75
+  },
+  {
+   "angle": -50,
+   "gain": -5.69
+  },
+  {
+   "angle": -40,
+   "gain": -4.0
+  },
+  {
+   "angle": -30,
+   "gain": -2.69
+  },
+  {
+   "angle": -20,
+   "gain": -1.75
+  },
+  {
+   "angle": -10,
+   "gain": -1.19
+  },
+  {
+   "angle": 0,
+   "gain": -1.0
+  },
+  {
+   "angle": 10,
+   "gain": -1.19
+  },
+  {
+   "angle": 20,
+   "gain": -1.75
+  },
+  {
+   "angle": 30,
+   "gain": -2.69
+  },
+  {
+   "angle": 40,
+   "gain": -4.0
+  },
+  {
+   "angle": 50,
+   "gain": -5.69
+  },
+  {
+   "angle": 60,
+   "gain": -7.75
+  },
+  {
+   "angle": 70,
+   "gain": -10.19
+  },
+  {
+   "angle": 80,
+   "gain": -13.0
+  },
+  {
+   "angle": 90,
+   "gain": -13.0
+  }
+ ]
+}
